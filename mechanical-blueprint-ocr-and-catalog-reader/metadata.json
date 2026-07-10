@@ -1,0 +1,6 @@
+{
+  "name": "Mechanical Blueprint OCR and Catalog Reader",
+  "description": "High-fidelity bilingual (Japanese/English) technical extraction from mechanical engineering blueprints and catalogs, with interactive vector-based overlay visualization, historical parameter improvement, and precise data tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
